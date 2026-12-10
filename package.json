@@ -19,7 +19,7 @@
         "@astrojs/starlight": "^0.43.2",
         "@tailwindcss/vite": "^4.3.5",
         "astro": "^7.4.14",
-        "astro-mermaid": "^2.2.1",
+        "astro-mermaid": "^2.2.2",
         "laravel-vite-plugin": "^3.2.1",
         "mermaid": "^12.4.1",
         "oxfmt": "^0.81.0",

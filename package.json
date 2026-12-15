@@ -12,13 +12,13 @@
         "format:check": "oxfmt --check"
     },
     "dependencies": {
-        "@redocly/cli": "^2.90.0",
+        "@redocly/cli": "^2.91.0",
         "axios": "^1.22.0"
     },
     "devDependencies": {
-        "@astrojs/starlight": "^0.43.2",
+        "@astrojs/starlight": "^0.43.3",
         "@tailwindcss/vite": "^4.3.5",
-        "astro": "^7.5.0",
+        "astro": "^7.5.1",
         "astro-mermaid": "^2.2.2",
         "laravel-vite-plugin": "^3.2.1",
         "mermaid": "^12.4.1",
